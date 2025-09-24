@@ -8,3 +8,7 @@ node_modules
 
 *.log
 *qr.png
+
+drive.google.json
+google2.json
+googlesheets.json
